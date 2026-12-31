@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote fetch="https://git.codelinaro.org/clo/le" name="clo-le"/>
+    <project remote="clo-le" name="meta-qti-camera" path="poky/meta-qti-camera" revision="1bb267eeb15610b422b401fd31adbff8be594e9d" upstream="refs/heads/camera-meta.le.7.0.r5-rel"/>
+    <project remote="clo-la" name="platform/packages/apps/SnapdragonCamera" path="vendor/codeaurora/packages/apps/SnapdragonCamera" revision="7505d9eb566ab5c142bc6d55e75cb37721a59c0c" upstream="refs/heads/camera-SnapdragonCamera.lnx.7.0.r2-rel">
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/app_snapcam_product.mk" src="app_snapcam_system_product.mk"/>
+    </project>
+    <project remote="clo-la" name="platform/vendor/opensource/camera-kernel" path="vendor/qcom/opensource/camera-kernel" revision="d79bbb1f17611261b21eecf46478c42877a6cde2" upstream="refs/heads/camera-kernel.lnx.7.0.r2-rel">
+        <linkfile dest="vendor/qcom/defs/board-defs/vendor/camera-kernel_board.mk" src="board.mk"/>
+        <linkfile dest="vendor/qcom/defs/product-defs/vendor/camera-kernel_product.mk" src="product.mk"/>
+    </project>
+</manifest>
