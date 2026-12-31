@@ -38,14 +38,20 @@ mkdir WORKSPACE
 cd WORKSPACE
 ```
 
-Initialize the manifest repository:
+Choose a manifest before syncing. The default manifest contains shared sources only. Each device manifest includes the default manifest, its platform sources, and device overrides.
 
 > [!IMPORTANT]
 > Configure your real name and email address in Git before you initialize Repo if you plan to submit patches.
 
 ```bash
-repo init -u https://github.com/AOSPA/manifest -b calcite
+# Common sources only
+repo init -u https://github.com/oplus-8650-clo/manifest.git -b calcite
+
+# Avalon, including Lanai and OnePlus sources
+repo init -u https://github.com/oplus-8650-clo/manifest.git -b calcite -m products/avalon.xml
 ```
+
+For an existing Avalon checkout that uses `default.xml` or `avalon.xml`, run `repo init -m products/avalon.xml` before the first sync with this layout.
 
 ### Download the source tree
 
